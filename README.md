@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/commons"><img src="banner.png" width="100%" alt="commons — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/commons@main/repo-muse.svg" width="100%" alt="Муза commons: мастерская КРУГЛЫЙ СТОЛ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 477 | 101 | 219 | 2026-11-28 | 20 |
+| 482 | 104 | 232 | 2026-11-30 | 20 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# commons
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/commons"><img src="banner.png" width="100%" alt="commons — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # commons
 

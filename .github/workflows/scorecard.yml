@@ -9,7 +9,7 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: "17 4 * * 1" # еженедельно, понедельник 04:17 UTC — вне общего часа
+    - cron: "28 6 * * 1" # еженедельно, понедельник 04:17 UTC — вне общего часа
 
 permissions: read-all
 

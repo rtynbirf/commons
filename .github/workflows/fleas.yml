@@ -10,7 +10,7 @@ name: fleas
 
 on:
   schedule:
-    - cron: "43 2 * * 1" # еженедельно, понедельник 02:43 UTC — вне общего часа
+    - cron: "49 5 * * 1" # еженедельно, понедельник 02:43 UTC — вне общего часа
   workflow_dispatch:
 
 # Минимальные полномочия воркфлоу (Scorecard Token-Permissions)

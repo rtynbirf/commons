@@ -6,3 +6,4 @@
 *.py text
 *.sh text eol=lf
 LICENSE text
+/INV_LEDGER.jsonl merge=union

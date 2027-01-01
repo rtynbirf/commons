@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "commons",
@@ -393,6 +393,12 @@
   }
  ],
  "flesh": [
+  {
+   "name": "genesis-v05",
+   "desc": "GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор M, Ψ-эмерджентность, Reconcile, свидетель W; 31 тест; CI eженедельно",
+   "lang": "Python",
+   "cluster": ""
+  },
   {
    "name": "ruvson",
    "desc": "КНИГА RUVSON",
